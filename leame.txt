@@ -1,0 +1,1 @@
+Primer repositorio creado con git bash el dia 06/04/2026 con el objetivo de conocer los comandos basicos de git 
